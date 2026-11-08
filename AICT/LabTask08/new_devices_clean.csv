@@ -1,0 +1,9 @@
+device_id,device_type,status,assigned_to
+D101,Laptop,Active,IT Pool
+D102,Laptop,Active,Student Lab
+D103,Monitor,Active,IT Pool
+D104,Tablet,Active,Library
+D105,Desktop,Retired,Admin
+D106,Laptop,Active,Student Lab
+D107,Printer,In Repair,IT Pool
+D108,Router,Active,Network Lab
